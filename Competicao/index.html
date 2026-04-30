@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fonseca vs Duarte</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f2f2f2;
+    }
+
+    h1 {
+      margin-top: 30px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
+      gap: 50px;
+    }
+
+    .player {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 220px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .score {
+      font-size: 40px;
+      margin: 15px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background: #007bff;
+      color: white;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🏆 Competição: Fonseca vs Duarte</h1>
+
+  <div class="container">
+    
+    <div class="player">
+      <img src="fonseca.jpg" alt="Foto do Fonseca">
+      <h2>Fonseca</h2>
+      <div class="score" id="score1">0</div>
+      <button onclick="addPoint(1)">+1 ponto</button>
+    </div>
+
+    <div class="player">
+      <img src="duarte.jpg" alt="Foto do Duarte">
+      <h2>Duarte</h2>
+      <div class="score" id="score2">0</div>
+      <button onclick="addPoint(2)">+1 ponto</button>
+    </div>
+
+  </div>
+
+  <script>
+    let score1 = 0;
+    let score2 = 0;
+
+    function addPoint(player) {
+      if (player === 1) {
+        score1++;
+        document.getElementById("score1").innerText = score1;
+      } else {
+        score2++;
+        document.getElementById("score2").innerText = score2;
+      }
+    }
+  </script>
+
+</body>
+</html>
